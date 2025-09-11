@@ -23,4 +23,4 @@ const person1 = new Person("Coco Martin",24,"Masahista" );
 
 
 person1.getName();
-person1.displayInfo();
+person1.displayInfo()
